@@ -1,0 +1,56 @@
+/* Insomnia Host — custom dashboard layout */
+:root{--insomnia:#A75ED6;--insomnia-2:#7C3DB4;--bg:#09070f;--panel:#15111f;--panel2:#1c1728;--line:rgba(190,135,235,.18);--muted:#a99bb8}
+*{box-sizing:border-box}
+html,body{margin:0!important;background:var(--bg)!important;color:#f7f1ff!important;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif!important;-webkit-font-smoothing:antialiased}
+body{overflow:hidden!important;background-image:radial-gradient(ellipse at 50% -15%,rgba(167,94,214,.22),transparent 48%),radial-gradient(ellipse at 100% 65%,rgba(92,43,132,.12),transparent 40%)!important}
+.mainContainer{height:100vh!important;overflow-y:auto!important;overflow-x:hidden!important;scroll-behavior:smooth}
+#initial-screen{height:auto!important;min-height:100vh!important;padding:112px 24px 68px!important;justify-content:center!important;position:relative!important;background:transparent!important}
+#initial-screen:before{content:"INSOMNIA HOST  /  PLAYSTATION 4";position:absolute;top:34px;left:50%;transform:translateX(-50%);font-size:11px;letter-spacing:.28em;font-weight:800;color:#c99be8;white-space:nowrap;opacity:.9}
+#initial-screen header{position:absolute!important;top:22px!important;left:auto!important;right:24px!important;display:flex!important;align-items:center;gap:9px!important}
+#initial-screen header button{background:rgba(28,23,40,.88)!important;border:1px solid var(--line)!important;border-radius:12px!important;min-height:42px;backdrop-filter:blur(12px);color:#e9d8f7!important}
+#initial-screen header button:hover{background:rgba(167,94,214,.2)!important;border-color:rgba(167,94,214,.6)!important}
+#pslogo{margin:0!important;padding:0!important;background:transparent!important;border:0!important;outline:0!important}
+#ps-logo-container{width:156px!important;height:156px!important;padding:28px!important;border-radius:38px!important;background:linear-gradient(145deg,rgba(167,94,214,.24),rgba(40,25,55,.78))!important;border:1px solid rgba(190,135,235,.35)!important;box-shadow:0 20px 80px rgba(115,54,156,.25),inset 0 1px rgba(255,255,255,.08)!important}
+#ps-logo-container:hover{transform:translateY(-4px) scale(1.025)!important;box-shadow:0 24px 90px rgba(167,94,214,.35)!important}
+#ps-logo{width:92px!important;height:92px!important;fill:#c58aeb!important}
+#click-to-start-text{font-size:15px!important;letter-spacing:.12em;text-transform:uppercase;color:#d9c3e9!important;font-weight:700!important;margin-top:24px!important}
+.compatibilityMessage{text-align:center;margin-top:6px}
+#PS4FW{font-size:14px!important;color:#cdb7df!important}
+#exploitChainLabel{font-size:12px!important;color:var(--muted)!important}
+#choosejb-initial{width:min(560px,100%)!important;margin-top:30px!important;padding:22px!important;background:rgba(21,17,31,.88)!important;border:1px solid var(--line)!important;border-radius:18px!important;box-shadow:0 18px 60px rgba(0,0,0,.22)!important}
+#choosejb-initial h3{color:#f3e8fb!important;font-size:16px!important;letter-spacing:.02em}
+#choosejb-initial label,#henSelection label{background:#211a2d!important;border:1px solid rgba(190,135,235,.18)!important;border-radius:12px!important;padding:12px 16px!important;transition:.2s!important}
+#choosejb-initial label:hover,#henSelection label:hover{border-color:var(--insomnia)!important;background:#2a1d39!important}
+input[type=radio]{accent-color:var(--insomnia)!important}
+#scrollDown{bottom:18px!important;color:#bd8ce0!important;opacity:.7}
+#exploit-main-screen{height:auto!important;min-height:100vh!important;padding:34px 24px 50px!important;background:transparent!important;display:block!important}
+#exploitContainer{display:grid!important;grid-template-columns:minmax(280px,.85fr) minmax(440px,1.35fr)!important;gap:20px!important;width:min(1440px,100%)!important;height:auto!important;min-height:680px!important;margin:0 auto!important;padding:0!important;align-items:stretch!important}
+#exploit-status-panel,#payloadsSection{background:linear-gradient(155deg,rgba(28,23,40,.98),rgba(17,13,25,.98))!important;border:1px solid var(--line)!important;border-radius:20px!important;padding:22px!important;box-shadow:0 18px 55px rgba(0,0,0,.2)!important;min-width:0!important}
+#exploit-status-panel h2,#payloadsSection h2{color:#f2e5fb!important;font-size:18px!important;font-weight:750!important;letter-spacing:.01em}
+#DebugConsole{background:#09070e!important;border:1px solid rgba(190,135,235,.14)!important;border-radius:14px!important;color:#d7b8ee!important;min-height:250px!important}
+#henSelection{flex-wrap:wrap!important;gap:9px!important}
+#henSelection label{padding:9px 11px!important}
+#exploitRun{width:48px!important;height:48px!important;background:linear-gradient(135deg,#b36be0,#7936b1)!important;box-shadow:0 8px 24px rgba(167,94,214,.28)!important}
+#exploitRun:hover{filter:brightness(1.12)}
+#payloadsSection{min-height:650px!important}
+#payloadsSection>div:first-child{align-items:center!important}
+#payloadsGrid{max-height:calc(100vh - 280px)!important;min-height:340px!important;padding-right:4px}
+.tabs{background:#171220!important;border:1px solid var(--line)!important;border-radius:14px!important;padding:5px!important;box-shadow:none!important;position:sticky!important;top:0!important}
+#default-tab{gap:4px!important}
+#default-tab button{border:0!important;border-radius:10px!important;padding:12px 10px!important;color:#b9a8c8!important;transition:.2s!important}
+#default-tab button[aria-selected=true]{background:rgba(167,94,214,.2)!important;color:#e8c9ff!important;border-bottom:2px solid var(--insomnia)!important}
+#default-tab button:hover{background:rgba(167,94,214,.12)!important;color:#fff!important}
+#tools,#homebrew,#linux,#advanced,#custom{background:transparent!important;padding:14px 2px!important}
+.payload{background:#20192b!important;border:1px solid rgba(190,135,235,.13)!important;border-radius:13px!important;padding:13px!important;margin-bottom:10px!important;transition:border-color .18s,transform .18s!important}
+.payload:hover{border-color:rgba(167,94,214,.55)!important;transform:translateY(-1px)}
+button,select,input[type=text],input[type=file]{border-radius:10px!important}
+button{transition:background-color .18s,border-color .18s,transform .18s!important}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #bd83e8!important;outline-offset:2px!important}
+select,input[type=text],input[type=file]{background-color:#211a2c!important;color:#f4eaff!important;border:1px solid var(--line)!important}
+#successRate{color:#c99be8!important}
+::-webkit-scrollbar{width:7px!important}::-webkit-scrollbar-track{background:#0d0a13!important}::-webkit-scrollbar-thumb{background:#513365!important;border-radius:20px!important}::-webkit-scrollbar-thumb:hover{background:#8d4db7!important}
+@media(max-width:900px){#exploitContainer{grid-template-columns:1fr!important;min-height:0!important}#payloadsGrid{max-height:65vh!important}#exploit-status-panel{min-height:460px!important}}
+@media(max-width:600px){#initial-screen{padding:100px 16px 60px!important}#initial-screen:before{left:16px;transform:none;top:35px;font-size:9px;letter-spacing:.16em}#initial-screen header{right:12px!important;top:14px!important;gap:5px!important}#initial-screen header button{padding:8px!important;min-height:38px}#initial-screen header #updateCache{font-size:11px!important;padding:8px!important}#ps-logo-container{width:128px!important;height:128px!important;border-radius:30px!important}#ps-logo{width:76px!important;height:76px!important}#choosejb-initial{padding:16px!important}#choosejb-initial .flex{gap:8px!important}#exploit-main-screen{padding:16px 12px 30px!important}#exploit-status-panel,#payloadsSection{padding:15px!important;border-radius:16px!important}#default-tab button{font-size:12px!important;padding:10px 5px!important}#payloadsSection{min-height:540px!important}}
+
+/* Insomnia brand mark: use the supplied moon icon as the app logo. */
+#ps-logo{display:block!important;object-fit:contain!important;fill:none!important;filter:none!important}
